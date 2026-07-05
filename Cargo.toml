@@ -1,0 +1,9 @@
+[package]
+name = "bytefreq-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Niels Hartmann"]
+description = "Byte frequency table and Shannon entropy for a single file"
+license = "MIT"
+
+[dependencies]
